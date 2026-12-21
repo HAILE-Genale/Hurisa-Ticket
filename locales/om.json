@@ -1,0 +1,272 @@
+{
+  "Home": "Fuula jalqabaa",
+  "Tickets": "Tikkeettiiwwan",
+  "How it works": "Akkaataa itti hojjetu",
+  "Check reservation": "Haala qabannoo ilaali",
+  "Ticket details": "Odeeffannoo tikkeettii",
+  "Number {{number}}": "Lakkoofsa {{number}}",
+  "Selected by you": "Ati filatte",
+  "Available": "Ni argama",
+  "Awaiting confirmation": "Mirkaneessa eeggachaa jira",
+  "Round closed": "Marsaan cufameera",
+  "Taken": "Kan fudhatame",
+  "This ticket is available to reserve.": "Tikkeettiin kun qabachuuf ni argama.",
+  "This ticket is reserved and waiting for organizer confirmation.": "Tikkeettiin kun qabameera; mirkaneessa qindeessaa eeggachaa jira.",
+  "This round is closed to new reservations.": "Marsaan kun qabannoo haaraaf cufameera.",
+  "This ticket has been confirmed and is unavailable.": "Tikkeettiin kun mirkanaa'eera; amma hin argamu.",
+  "Ticket price": "Gatii tikkeettii",
+  "Remove from selection": "Filannoo keessaa baasi",
+  "Select this ticket": "Tikkeettii kana filadhu",
+  "Organizer": "Qindeessaa",
+  "Organizer desk": "Bakka hojii qindeessaa",
+  "Organizer login": "Seensa qindeessaa",
+  "Organizer / HURISA TICKET": "Qindeessaa / HURISA TICKET",
+  "Manage your rounds, reservations, and confirmed payments.": "Marsawwan, qabannoowwanii fi kaffaltii mirkanaa'an bulchi.",
+  "Public page": "Fuula ummataa",
+  "Sign out": "Ba'i",
+  "Organizer sign in": "Qindeessaan seeni",
+  "Use your administrator account to manage this lottery.": "Lootoorii kana bulchuuf herrega bulchaa fayyadami.",
+  "Username": "Maqaa fayyadamaa",
+  "Password": "Jecha icciitii",
+  "Signing in…": "Seenaa jira…",
+  "Sign in": "Seeni",
+  "Round overview": "Cuunfaa marsaa",
+  "Assign tickets": "Tikkeettii ramadi",
+  "Export CSV": "CSV baasi",
+  "Print / Save PDF": "Maxxansi / PDF olkaa'i",
+  "Close form": "Unka cufi",
+  "New round": "Marsaa haaraa",
+  "Organizer action": "Tarkaanfii qindeessaa",
+  "Tickets are held as pending until you confirm payment.": "Kaffaltii hanga mirkaneessitutti tikkeettiiwwan yeroo muraasaaf qabamanii turu.",
+  "Customer name": "Maqaa maamilaa",
+  "Ticket numbers": "Lakkoofsota tikkeettii",
+  "Assigning…": "Ramadaa jira…",
+  "Assign as pending": "Eegaa jiru jechuun ramadi",
+  "Tickets total": "Ida'ama tikkeettii",
+  "Active round": "Marsaa hojii irra jiru",
+  "Open for reservation": "Qabachuuf banaa",
+  "Awaiting payment": "Kaffaltii eeggachaa jira",
+  "Pending reservations": "Qabannoowwan eeggachaa jiran",
+  "Confirmed payments": "Kaffaltii mirkanaa'e",
+  "Create a lottery round": "Marsaa lootoorii uumi",
+  "Round name": "Maqaa marsaa",
+  "Ticket count": "Baay'ina tikkeettii",
+  "Price per ticket (ETB)": "Gatii tikkeettii tokkoo (ETB)",
+  "Prize title": "Maqaa badhaasaa",
+  "Prize details": "Ibsa badhaasaa",
+  "Opens at": "Yeroo itti banamu",
+  "Closes at": "Yeroo itti cufamu",
+  "Create round": "Marsaa uumi",
+  "Operations": "Hojiiwwan",
+  "Reservations": "Qabannoowwan",
+  "Reservation": "Qabannoo",
+  "Action": "Tarkaanfii",
+  "Payment proof received": "Ragaan kaffaltii galeera",
+  "Payment proof required": "Ragaan kaffaltii barbaachisa",
+  "Confirm": "Mirkaneessi",
+  "View proof": "Ragaa ilaali",
+  "Reject": "Diduu",
+  "Release tickets": "Tikkeettii gadhiisi",
+  "No matching reservations.": "Qabannoon walsimu hin jiru.",
+  "Round management": "Bulchiinsa marsaa",
+  "Lottery rounds": "Marsawwan lootoorii",
+  "Open round": "Marsaa bani",
+  "Close round": "Marsaa cufi",
+  "Announce winner": "Mo'ataa beeksisi",
+  "NOW OPEN": "AMMA BANAA",
+  "Choose your number.": "Lakkoofsa kee filadhu.",
+  "Make it count.": "Carraa kee fayyadami.",
+  "One ticket could turn an ordinary day into your moment. Choose your numbers and reserve securely.": "Tikkeettiin tokko guyyaa idilee kee gara carraa addaa keetti jijjiiruu danda'a. Lakkoofsota kee filadhuutii qabannoo kee galmeessi.",
+  "Choose tickets": "Tikkeettii filadhu",
+  "Secure reservation": "Qabannoo amanamaa",
+  "Across Ethiopia": "Itoophiyaa guutuu keessatti",
+  "This round's prize": "Badhaasa marsaa kanaa",
+  "The next big moment": "Carraa guddaa itti aanu",
+  "Prize details will be announced by the organizer.": "Ibsi badhaasaa qindeessaan ni beeksifama.",
+  "A new draw is being prepared.": "Lootoorii haaraan qophaa'aa jira.",
+  "No active round": "Marsaan hojii irra jiru hin jiru",
+  "Transparent, organizer-confirmed draws": "Lootoorii iftoomina qabu; qindeessaan mirkaneessa",
+  "The draw": "Lootoorii",
+  "Pick your numbers": "Lakkoofsota kee filadhu",
+  "Choose up to 10 available tickets for this round.": "Marsaa kanaaf tikkeettii argaman hanga 10 filadhu.",
+  "Round is open": "Marsaan banameera",
+  "Waiting for next round": "Marsaa itti aanu eeggachaa jira",
+  "Find a number, e.g. 042": "Lakkoofsa barbaadi, fakkeenyaaf 042",
+  "Selected": "Filatame",
+  "Try again": "Irra deebi'i yaali",
+  "Loading ticket numbers…": "Lakkoofsota tikkeettii fe'aa jira…",
+  "No active lottery round": "Marsaan lootoorii hojii irra jiru hin jiru",
+  "Check back soon for the next draw.": "Lootoorii itti aanu argachuuf yeroo muraasa booda deebi'i ilaali.",
+  "No ticket number matches “{{query}}”.": "Lakkoofsi tikkeettii “{{query}}” jedhu hin jiru.",
+  "{{count}} selected": "{{count}} filatame",
+  "Select available numbers to continue": "Itti fufuuf lakkoofsota argaman filadhu",
+  "Reserve tickets": "Tikkeettii qabsiifadhu",
+  "Simple & secure": "Salphaa fi amanamaa",
+  "Three steps to your ticket": "Tikkeettii argachuuf tarkaanfii sadii",
+  "Choose a number": "Lakkoofsa filadhu",
+  "Browse the live ticket list and select up to ten available numbers.": "Tarree tikkeettii yeroo ammaa ilaaliitii lakkoofsota argaman hanga kudhan filadhu.",
+  "Make your reservation": "Qabannoo kee galmeessi",
+  "Share your contact details. Your tickets are held for 24 hours.": "Odeeffannoo quunnamtii kee kenni. Tikkeettiiwwan kee sa'aatii 24 qabamanii turu.",
+  "Confirm your payment": "Kaffaltii kee mirkaneessi",
+  "Follow the payment instructions. The organizer confirms your ticket after payment.": "Qajeelfama kaffaltii hordofi. Kaffaltii booda qindeessaan tikkeettii kee ni mirkaneessa.",
+  "Fair, clear, and made for everyone.": "Haqa qabeessa, iftoomina qabu, nama hundaaf.",
+  "Reservation lookup": "Qabannoo barbaadi",
+  "Check your ticket": "Tikkeettii kee ilaali",
+  "Enter the reference you received when you reserved.": "Yeroo qabannoo gootu lakkoofsa wabii argatte galchi.",
+  "Reservation reference": "Lakkoofsa wabii qabannoo",
+  "e.g. 8c14…": "fakkeenyaaf 8c14…",
+  "Check status": "Haala isaa ilaali",
+  "Payment is awaiting organizer confirmation. Complete payment and submit its screenshot.": "Kaffaltiin mirkaneessa qindeessaa eeggachaa jira. Kaffaliitii suuraa ragaa isaa ergi.",
+  "Payment confirmed. Your tickets are confirmed for this draw.": "Kaffaltiin mirkanaa'eera. Tikkeettiiwwan kee lootoorii kanaaf mirkanaa'aniiru.",
+  "Reservation {{status}}. Contact the organizer for help.": "Qabannoon {{status}} dha. Gargaarsaaf qindeessaa quunnami.",
+  "Reference: {{id}}": "Wabii: {{id}}",
+  "Print ticket receipt": "Ragaa tikkeettii maxxansi",
+  "Payment screenshot": "Suuraa ragaa kaffaltii",
+  "Required before the organizer can confirm payment. JPG, PNG, or WebP, up to 1.5 MB.": "Qindeessaan kaffaltii akka mirkaneessuuf barbaachisa. JPG, PNG ykn WebP, hanga 1.5 MB.",
+  "Uploading…": "Ol fe'aa jira…",
+  "Submit payment proof": "Ragaa kaffaltii ergi",
+  "Payment screenshot received. The organizer will verify it.": "Suuraan ragaa kaffaltii galeera. Qindeessaan ni mirkaneessa.",
+  "Your tickets, held for you": "Tikkeettiiwwan kee siif qabamaniiru",
+  "Your reservation will be held for 24 hours while you complete payment.": "Kaffaltii kee yeroo xumurtu qabannoon kee sa'aatii 24 siif tura.",
+  "Full name": "Maqaa guutuu",
+  "Phone number": "Lakkoofsa bilbilaa",
+  "City or location": "Magaalaa ykn bakka",
+  "Reserving…": "Qabsiisaa jira…",
+  "Your contact information is only visible to the organizer.": "Odeeffannoon quunnamtii kee qindeessaa qofaaf mul'ata.",
+  "Reservation created": "Qabannoon galmaa'eera",
+  "Numbers held for you.": "Lakkoofsota siif qabneerra.",
+  "Your reservation reference is private. Keep it safe to check the status later.": "Lakkoofsi wabii qabannoo kee odeeffannoo dhuunfaa dha. Haala qabannoo kee booda ilaaluuf lakkoofsa kana fayyadami.",
+  "Reference": "Wabii",
+  "Next steps": "Tarkaanfii itti aanu",
+  "Complete your payment within 24 hours using the organizer’s published payment method. Your tickets become confirmed after the organizer verifies payment.": "Mala kaffaltii qindeessaan beeksise fayyadamuun sa'aatii 24 keessatti kaffali. Kaffaltii erga qindeessaan mirkaneessee booda tikkeettiiwwan kee ni mirkanaa'u.",
+  "Hold expires {{date}}": "Qabannoon {{date}} irratti dhuma",
+  "Screenshot uploaded": "Suuraan ragaa ol fe'ameera",
+  "Upload payment screenshot": "Suuraa ragaa kaffaltii ol fe'i",
+  "Screenshot received. Your reservation remains pending until the organizer verifies payment.": "Suuraan ragaa galeera. Qindeessaan kaffaltii hanga mirkaneessutti qabannoon kee eeggataa jira.",
+  "Done": "Xumurame",
+  "Close": "Cufi",
+  "Dismiss": "Cufi",
+  "Allow pop-ups to print your ticket receipt.": "Ragaa tikkeettii maxxansuuf foddaa ol-bahaa hayyami.",
+  "Allow pop-ups to print or save the report as PDF.": "Gabaasa maxxansuuf ykn PDF godhanii olkaa'uuf foddaa ol-bahaa hayyami.",
+  "Choose a payment screenshot to continue.": "Itti fufuuf suuraa ragaa kaffaltii filadhu.",
+  "Screenshot must be smaller than 1.5 MB.": "Suuraan ragaa 1.5 MB gadi ta'uu qaba.",
+  "Upload a JPG, PNG, or WebP image.": "Suuraa JPG, PNG ykn WebP ol fe'i.",
+  "The selected file is not a valid supported image.": "Faayiliin filatame suuraa deeggarsa qabu miti.",
+  "Reservation is no longer awaiting payment.": "Qabannoon kun kaffaltii hin eeggatu.",
+  "Reservation reference not found.": "Lakkoofsi wabii qabannoo hin argamne.",
+  "Choose your payment method and include your reservation reference.": "Mala kaffaltii filadhuutii lakkoofsa wabii qabannoo kee dabaladhu.",
+  "Language": "Afaan",
+  "English": "English",
+  "Afaan Oromo": "Afaan Oromoo",
+  "Amharic": "Afaan Amaaraa",
+  "Connect Telegram for updates": "Oduu argachuuf Telegram walqabsiisi",
+  "Telegram update connection": "Walqabsiisa oduu Telegram",
+  "Open Telegram and press Start to receive updates in {{language}}.": "Oduu Afaan {{language}} argachuuf Telegram baniitii Start tuqi.",
+  "No Telegram bot is configured for this service.": "Bot Telegram tajaajila kanaaf hin qindaa'in.",
+  "Your reservation {{reference}} is awaiting organizer confirmation. Tickets: {{numbers}}.": "Qabannoon kee {{reference}} mirkaneessa qindeessaa eeggachaa jira. Tikkeettii: {{numbers}}.",
+  "Payment proof received for reservation {{reference}}. It is awaiting organizer confirmation.": "Ragaan kaffaltii qabannoo {{reference}} galeera. Mirkaneessa qindeessaa eeggachaa jira.",
+  "Reservation {{reference}} is confirmed. Tickets: {{numbers}}.": "Qabannoon {{reference}} mirkanaa'eera. Tikkeettii: {{numbers}}.",
+  "Reservation {{reference}} was rejected and tickets are available again.": "Qabannoon {{reference}} didameera; tikkeettiiwwan irra deebi'anii ni argamu.",
+  "Reservation {{reference}} expired and tickets are available again.": "Qabannoon {{reference}} yeroon isaa darbeera; tikkeettiiwwan irra deebi'anii ni argamu.",
+  "Reservation {{reference}} was released and tickets are available again.": "Qabannoon {{reference}} gadhiifameera; tikkeettiiwwan irra deebi'anii ni argamu.",
+  "Payment proof upload failed.": "Suuraan ragaa kaffaltii ol fe'uun hin milkoofne.",
+  "Choose your numbers and reserve securely.": "Lakkoofsota kee filadhuutii qabannoo kee galmeessi.",
+  "No active round is available.": "Marsaan banaa hin jiru.",
+  "Complete your details and choose 1–10 tickets.": "Odeeffannoo kee guutiitii tikkeettii 1 hanga 10 filadhu.",
+  "Round unavailable or invalid ticket number.": "Marsaan hin jiru ykn lakkoofsi tikkeettii sirrii miti.",
+  "Reservations are temporarily unavailable because Telegram is not configured.": "Telegram waan hin qindaa'iniif qabannoon yeroo muraasaaf hin danda'amu.",
+  "Too many requests. Try again in a minute.": "Gaaffii baay'ee ergameera. Daqiiqaa tokko booda irra deebi'i yaali.",
+  "Payment screenshot received. Your tickets are still awaiting organizer confirmation.": "Suuraan ragaa kaffaltii galeera. Tikkeettiiwwan kee ammallee mirkaneessa qindeessaa eeggachaa jiru.",
+  "Allow pop-ups to print your ticket receipt.": "Ragaa tikkeettii maxxansuuf foddaa ol-bahaa hayyami.",
+  "Allow pop-ups to print or save the report as PDF.": "Gabaasa maxxansuuf ykn PDF godhanii olkaa'uuf foddaa ol-bahaa hayyami.",
+  "Choose a payment screenshot to continue.": "Itti fufuuf suuraa ragaa kaffaltii filadhu.",
+  "Screenshot must be smaller than 1.5 MB.": "Suuraan ragaa 1.5 MB gadi ta'uu qaba.",
+  "Upload a JPG, PNG, or WebP image.": "Suuraa JPG, PNG ykn WebP ol fe'i.",
+  "The selected file is not a valid supported image.": "Faayiliin filatame suuraa deeggarsa qabu miti.",
+  "Reservation is no longer awaiting payment.": "Qabannoon kun kaffaltii hin eeggatu.",
+  "Reservation reference not found.": "Lakkoofsi wabii qabannoo hin argamne."
+  ,"Phone": "Bilbila"
+  ,"Location": "Bakka jireenyaa"
+  ,"Amount": "Maallaqa"
+  ,"Customer": "Maamila"
+  ,"Search name, phone, ticket, reference": "Maqaa, bilbila, tikkeettii ykn wabii barbaadi"
+  ,"Enter customer details and choose 1–10 ticket numbers.": "Odeeffannoo maamilaa guutiitii tikkeettii 1 hanga 10 filadhu."
+  ,"No open round is available.": "Marsaan banaan hin jiru."
+  ,"Ticket numbers must be unique and in range.": "Lakkoofsotni tikkeettii adda addaafi daangaa isaanii keessatti ta'uu qabu."
+  ,"Ticket {{number}} is no longer available.": "Tikkeettiin {{number}} amma hin argamu."
+  ,"Telegram is still recording this reservation. Retry shortly.": "Telegram qabannoo kana galmeessaa jira. Yeroo muraasa booda irra deebi'i yaali."
+  ,"Telegram could not record this reservation. No tickets were reserved; please try again.": "Telegram qabannoo kana galmeessuu hin dandeenye. Tikkeettii hin qabamne; irra deebi'ii yaali."
+  ,"Telegram could not record this assignment. No tickets were assigned.": "Telegram ramaddii kana galmeessuu hin dandeenye. Tikkeettiin hin ramadamne."
+  ,"Payment proof was saved, but Telegram could not be updated yet. Retry shortly.": "Ragaan kaffaltii olkaa'ameera; garuu Telegram ammallee hin haaromfamne. Yeroo muraasa booda irra deebi'i yaali."
+  ,"Payment screenshot not found.": "Suuraan ragaa kaffaltii hin argamne."
+  ,"Unsupported reservation action.": "Tarkaanfiin qabannoo kun hin deeggaramu."
+  ,"Reservation not found.": "Qabannoon hin argamne."
+  ,"Status is saved; Telegram synchronization will retry shortly.": "Haalli olkaa'ameera; Telegram waliin wal-simsiisuun yeroo muraasa booda irra deebi'ama."
+  ,"Reservation is no longer awaiting this action.": "Qabannoon kun tarkaanfii kana hin eeggatu."
+  ,"A payment screenshot is required before confirming payment.": "Kaffaltii mirkaneessuun dura suuraan ragaa kaffaltii barbaachisa."
+  ,"Telegram webhook authentication failed.": "Mirkaneessi webhook Telegram hin milkoofne."
+  ,"Telegram reservation channel is not configured.": "Chaanaalli qabannoo Telegram hin qindaa'in."
+  ,"Round not found.": "Marsaan hin argamne."
+  ,"Close the current open round before opening another.": "Marsaa biraa banuun dura marsaa banaa amma jiru cufi."
+  ,"Close the round before announcing a winner.": "Mo'ataa beeksisuu dura marsaa cufi."
+  ,"Enter the winning ticket number.": "Lakkoofsa tikkeettii mo'ataa galchi."
+  ,"Choose a paid ticket in this round.": "Marsaa kana keessaa tikkeettii kaffalame filadhu."
+  ,"Unsupported round action.": "Tarkaanfiin marsaa kun hin deeggaramu."
+  ,"Enter a round name, 1–5000 tickets, and a valid ticket price.": "Maqaa marsaa, tikkeettii 1–5000, fi gatii tikkeettii sirrii galchi."
+  ,"e.g. 12, 38, 104": "fakkeenyaaf 12, 38, 104"
+  ,"Lottery round created. Open it from the rounds list when it is ready.": "Marsaan lootoorii uumameera. Yeroo qophaa'u tarree marsaa keessaa bani."
+  ,"Enter the paid winning ticket number": "Lakkoofsa tikkeettii mo'ataa kaffalame galchi"
+  ,"Status": "Haala"
+  ,"Ticket {{number}}, {{status}}": "Tikkeettii {{number}}, {{status}}"
+  ,"Ticket {{number}}, selected by you": "Tikkeettii {{number}}, ati filatte"
+  ,"{{status}}": "{{status}}"
+  ,"{{count}} reservations": "Qabannoo {{count}}"
+  ,"{{count}} tickets": "Tikkeettii {{count}}"
+  ,"Tickets: {{count}} numbers": "Tikkeettii: lakkoofsa {{count}}"
+  ,"Closes {{date}}": "{{date}} irratti cufa"
+  ,"{{price}} / ticket": "{{price}} / tikkeettii"
+  ,"Status: {{status}}": "Haala: {{status}}"
+  ,"Reservation receipt": "Ragaa qabannoo"
+  ,"Payment is confirmed by the organizer.": "Kaffaltiin qindeessaan mirkanaa'a."
+  ,"HURISA TICKET records": "Galmee HURISA TICKET"
+  ,"Generated {{date}}. Personal information is confidential.": "{{date}} irratti qophaa'e. Odeeffannoon dhuunfaa iccitii dha."
+  ,"Personal information is confidential.": "Odeeffannoon dhuunfaa iccitii dha."
+  ,"Ticket inventory": "Galmee tikkeettii"
+  ,"available": "Ni argama"
+  ,"pending": "Eeggachaa jira"
+  ,"paid": "Kaffaltiin mirkanaa'eera"
+  ,"rejected": "Didameera"
+  ,"expired": "Yeroon isaa darbeera"
+  ,"released": "Gadhiifameera"
+  ,"draft": "Qophaa'aa jira"
+  ,"open": "Banaa"
+  ,"closed": "Cufameera"
+  ,"in 24 hours": "sa'aatii 24 keessatti"
+  ,"Toggle navigation": "Maalimmoo navigeeshinii jijjiiri"
+  ,"HURISA TICKET home": "Fuula jalqabaa HURISA TICKET"
+  ,"e.g. New Year Draw": "fakkeenyaaf Lootoorii Bara Haaraa"
+  ,"e.g. Grand prize": "fakkeenyaaf Badhaasa guddaa"
+  ,"e.g. Addis Ababa": "fakkeenyaaf Finfinnee"
+  ,"ORGANIZER ACTION": "TARKAANFII QINDEESSAA"
+  ,"ROUND OVERVIEW": "CUUNFAA MARSAA"
+  ,"REFERENCE": "WABII"
+  ,"Name": "Maqaa"
+  ,"Proof uploaded": "Ragaan ol fe'ame"
+  ,"Expires": "Yeroon isaa dhuma"
+  ,"yes": "eeyyee"
+  ,"no": "lakki"
+  ,"Keep this reference to check your reservation.": "Qabannoo kee ilaaluuf wabii kana olkaa'i."
+  ,"Reservations ({{count}})": "Qabannoowwan ({{count}})"
+  ,"Ticket inventory ({{count}})": "Tarree tikkeettii ({{count}})"
+  ,"THIS ROUND'S PRIZE": "BADHAASA MARSAA KANAA"
+  ,"Request failed ({{status}})": "Gaaffiin hin milkoofne ({{status}})"
+  ,"/ ticket": "/ tikkeettii"
+  ,"Search ticket number": "Lakkoofsa tikkeettii barbaadi"
+  ,"Hurisa Ticket home": "Fuula jalqabaa Hurisa Ticket"
+  ,"Administrator authentication required": "Mirkaneessi bulchaa barbaachisa"
+  ,"Choose a payment screenshot.": "Suuraa ragaa kaffaltii filadhu."
+  ,"Reservation is no longer pending.": "Qabannoon kun amma eeggachaa hin jiru."
+  ,"Origin not allowed.": "Madda kana hin hayyamamne."
+  ,"Not found.": "Hin argamne."
+  ,"The server could not be reached. Check your connection and try again.": "Sarvariin hin argamne. Walqunnamtii kee ilaaliitii irra deebi'ii yaali."
+}

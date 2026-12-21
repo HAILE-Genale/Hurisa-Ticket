@@ -1,0 +1,291 @@
+{
+  "Home": "Home",
+  "Tickets": "Tickets",
+  "How it works": "How it works",
+  "Check reservation": "Check reservation",
+  "Ticket details": "Ticket details",
+  "Number {{number}}": "Number {{number}}",
+  "Selected by you": "Selected by you",
+  "Available": "Available",
+  "Awaiting confirmation": "Awaiting confirmation",
+  "Round closed": "Round closed",
+  "Taken": "Taken",
+  "This ticket is available to reserve.": "This ticket is available to reserve.",
+  "This ticket is reserved and waiting for organizer confirmation.": "This ticket is reserved and waiting for organizer confirmation.",
+  "This round is closed to new reservations.": "This round is closed to new reservations.",
+  "This ticket has been confirmed and is unavailable.": "This ticket has been confirmed and is unavailable.",
+  "Ticket price": "Ticket price",
+  "Remove from selection": "Remove from selection",
+  "Select this ticket": "Select this ticket",
+  "Organizer": "Organizer",
+  "Organizer desk": "Organizer desk",
+  "Organizer login": "Organizer login",
+  "Organizer / HURISA TICKET": "Organizer / HURISA TICKET",
+  "Manage your rounds, reservations, and confirmed payments.": "Manage your rounds, reservations, and confirmed payments.",
+  "Public page": "Public page",
+  "Sign out": "Sign out",
+  "Organizer sign in": "Organizer sign in",
+  "Use your administrator account to manage this lottery.": "Use your administrator account to manage this lottery.",
+  "Username": "Username",
+  "Password": "Password",
+  "Signing in…": "Signing in…",
+  "Sign in": "Sign in",
+  "Round overview": "Round overview",
+  "Assign tickets": "Assign tickets",
+  "Export CSV": "Export CSV",
+  "Print / Save PDF": "Print / Save PDF",
+  "Close form": "Close form",
+  "New round": "New round",
+  "Organizer action": "Organizer action",
+  "Tickets are held as pending until you confirm payment.": "Tickets are held as pending until you confirm payment.",
+  "Customer name": "Customer name",
+  "Ticket numbers": "Ticket numbers",
+  "Assigning…": "Assigning…",
+  "Assign as pending": "Assign as pending",
+  "Tickets total": "Tickets total",
+  "Active round": "Active round",
+  "Open for reservation": "Open for reservation",
+  "Awaiting payment": "Awaiting payment",
+  "Pending reservations": "Pending reservations",
+  "Confirmed payments": "Confirmed payments",
+  "Create a lottery round": "Create a lottery round",
+  "Round name": "Round name",
+  "Ticket count": "Ticket count",
+  "Price per ticket (ETB)": "Price per ticket (ETB)",
+  "Prize title": "Prize title",
+  "Prize details": "Prize details",
+  "Opens at": "Opens at",
+  "Closes at": "Closes at",
+  "Create round": "Create round",
+  "Operations": "Operations",
+  "Reservations": "Reservations",
+  "Reservation": "Reservation",
+  "Action": "Action",
+  "Payment proof received": "Payment proof received",
+  "Payment proof required": "Payment proof required",
+  "Confirm": "Confirm",
+  "View proof": "View proof",
+  "Reject": "Reject",
+  "Release tickets": "Release tickets",
+  "No matching reservations.": "No matching reservations.",
+  "Round management": "Round management",
+  "Lottery rounds": "Lottery rounds",
+  "Open round": "Open round",
+  "Close round": "Close round",
+  "Announce winner": "Announce winner",
+  "NOW OPEN": "NOW OPEN",
+  "Choose your number.": "Choose your number.",
+  "Make it count.": "Make it count.",
+  "One ticket could turn an ordinary day into your moment. Choose your numbers and reserve securely.": "One ticket could turn an ordinary day into your moment. Choose your numbers and reserve securely.",
+  "Choose tickets": "Choose tickets",
+  "Secure reservation": "Secure reservation",
+  "Across Ethiopia": "Across Ethiopia",
+  "This round's prize": "This round's prize",
+  "The next big moment": "The next big moment",
+  "Prize details will be announced by the organizer.": "Prize details will be announced by the organizer.",
+  "A new draw is being prepared.": "A new draw is being prepared.",
+  "Tickets": "Tickets",
+  "No active round": "No active round",
+  "Transparent, organizer-confirmed draws": "Transparent, organizer-confirmed draws",
+  "The draw": "The draw",
+  "Pick your numbers": "Pick your numbers",
+  "Choose up to 10 available tickets for this round.": "Choose up to 10 available tickets for this round.",
+  "Round is open": "Round is open",
+  "Waiting for next round": "Waiting for next round",
+  "Find a number, e.g. 042": "Find a number, e.g. 042",
+  "Selected": "Selected",
+  "Taken": "Taken",
+  "Try again": "Try again",
+  "Loading ticket numbers…": "Loading ticket numbers…",
+  "No active lottery round": "No active lottery round",
+  "Check back soon for the next draw.": "Check back soon for the next draw.",
+  "No ticket number matches “{{query}}”.": "No ticket number matches “{{query}}”.",
+  "{{count}} selected": "{{count}} selected",
+  "Select available numbers to continue": "Select available numbers to continue",
+  "Reserve tickets": "Reserve tickets",
+  "Simple & secure": "Simple & secure",
+  "Three steps to your ticket": "Three steps to your ticket",
+  "Choose a number": "Choose a number",
+  "Browse the live ticket list and select up to ten available numbers.": "Browse the live ticket list and select up to ten available numbers.",
+  "Make your reservation": "Make your reservation",
+  "Share your contact details. Your tickets are held for 24 hours.": "Share your contact details. Your tickets are held for 24 hours.",
+  "Confirm your payment": "Confirm your payment",
+  "Follow the payment instructions. The organizer confirms your ticket after payment.": "Follow the payment instructions. The organizer confirms your ticket after payment.",
+  "Fair, clear, and made for everyone.": "Fair, clear, and made for everyone.",
+  "Reservation lookup": "Reservation lookup",
+  "Check your ticket": "Check your ticket",
+  "Enter the reference you received when you reserved.": "Enter the reference you received when you reserved.",
+  "Reservation reference": "Reservation reference",
+  "e.g. 8c14…": "e.g. 8c14…",
+  "Check status": "Check status",
+  "Payment is awaiting organizer confirmation. Complete payment and submit its screenshot.": "Payment is awaiting organizer confirmation. Complete payment and submit its screenshot.",
+  "Payment confirmed. Your tickets are confirmed for this draw.": "Payment confirmed. Your tickets are confirmed for this draw.",
+  "Reservation {{status}}. Contact the organizer for help.": "Reservation {{status}}. Contact the organizer for help.",
+  "Reference: {{id}}": "Reference: {{id}}",
+  "Print ticket receipt": "Print ticket receipt",
+  "Payment screenshot": "Payment screenshot",
+  "Required before the organizer can confirm payment. JPG, PNG, or WebP, up to 1.5 MB.": "Required before the organizer can confirm payment. JPG, PNG, or WebP, up to 1.5 MB.",
+  "Uploading…": "Uploading…",
+  "Submit payment proof": "Submit payment proof",
+  "Payment screenshot received. The organizer will verify it.": "Payment screenshot received. The organizer will verify it.",
+  "Secure reservation": "Secure reservation",
+  "Your tickets, held for you": "Your tickets, held for you",
+  "Your reservation will be held for 24 hours while you complete payment.": "Your reservation will be held for 24 hours while you complete payment.",
+  "Full name": "Full name",
+  "Phone number": "Phone number",
+  "City or location": "City or location",
+  "Reserving…": "Reserving…",
+  "Your contact information is only visible to the organizer.": "Your contact information is only visible to the organizer.",
+  "Reservation created": "Reservation created",
+  "Numbers held for you.": "Numbers held for you.",
+  "Your reservation reference is private. Keep it safe to check the status later.": "Your reservation reference is private. Keep it safe to check the status later.",
+  "Reference": "Reference",
+  "Next steps": "Next steps",
+  "Complete your payment within 24 hours using the organizer’s published payment method. Your tickets become confirmed after the organizer verifies payment.": "Complete your payment within 24 hours using the organizer’s published payment method. Your tickets become confirmed after the organizer verifies payment.",
+  "Hold expires {{date}}": "Hold expires {{date}}",
+  "Screenshot uploaded": "Screenshot uploaded",
+  "Upload payment screenshot": "Upload payment screenshot",
+  "Screenshot received. Your reservation remains pending until the organizer verifies payment.": "Screenshot received. Your reservation remains pending until the organizer verifies payment.",
+  "Done": "Done",
+  "Close": "Close",
+  "Dismiss": "Dismiss",
+  "Payment proof upload failed.": "Payment proof upload failed.",
+  "Choose your numbers and reserve securely.": "Choose your numbers and reserve securely.",
+  "No active round is available.": "No active round is available.",
+  "Complete your details and choose 1–10 tickets.": "Complete your details and choose 1–10 tickets.",
+  "Round unavailable or invalid ticket number.": "Round unavailable or invalid ticket number.",
+  "Reservations are temporarily unavailable because Telegram is not configured.": "Reservations are temporarily unavailable because Telegram is not configured.",
+  "Too many requests. Try again in a minute.": "Too many requests. Try again in a minute.",
+  "Payment screenshot received. Your tickets are still awaiting organizer confirmation.": "Payment screenshot received. Your tickets are still awaiting organizer confirmation.",
+  "Choose your payment method and include your reservation reference.": "Choose your payment method and include your reservation reference.",
+  "Language": "Language",
+  "English": "English",
+  "Afaan Oromo": "Afaan Oromo",
+  "Amharic": "Amharic",
+  "Connect Telegram for updates": "Connect Telegram for updates",
+  "Telegram update connection": "Telegram update connection",
+  "Open Telegram and press Start to receive updates in {{language}}.": "Open Telegram and press Start to receive updates in {{language}}.",
+  "No Telegram bot is configured for this service.": "No Telegram bot is configured for this service.",
+  "Your reservation {{reference}} is awaiting organizer confirmation. Tickets: {{numbers}}.": "Your reservation {{reference}} is awaiting organizer confirmation. Tickets: {{numbers}}.",
+  "Payment proof received for reservation {{reference}}. It is awaiting organizer confirmation.": "Payment proof received for reservation {{reference}}. It is awaiting organizer confirmation.",
+  "Reservation {{reference}} is confirmed. Tickets: {{numbers}}.": "Reservation {{reference}} is confirmed. Tickets: {{numbers}}.",
+  "Reservation {{reference}} was rejected and tickets are available again.": "Reservation {{reference}} was rejected and tickets are available again.",
+  "Reservation {{reference}} expired and tickets are available again.": "Reservation {{reference}} expired and tickets are available again.",
+  "Reservation {{reference}} was released and tickets are available again.": "Reservation {{reference}} was released and tickets are available again.",
+  "Allow pop-ups to print your ticket receipt.": "Allow pop-ups to print your ticket receipt.",
+  "Allow pop-ups to print or save the report as PDF.": "Allow pop-ups to print or save the report as PDF.",
+  "Choose a payment screenshot to continue.": "Choose a payment screenshot to continue.",
+  "Screenshot must be smaller than 1.5 MB.": "Screenshot must be smaller than 1.5 MB.",
+  "Upload a JPG, PNG, or WebP image.": "Upload a JPG, PNG, or WebP image.",
+  "The selected file is not a valid supported image.": "The selected file is not a valid supported image.",
+  "Reservation is no longer awaiting payment.": "Reservation is no longer awaiting payment.",
+  "Reservation reference not found.": "Reservation reference not found.",
+  "Payment proof upload failed.": "Payment proof upload failed.",
+  "Choose your numbers and reserve securely.": "Choose your numbers and reserve securely.",
+  "No active round is available.": "No active round is available.",
+  "Complete your details and choose 1–10 tickets.": "Complete your details and choose 1–10 tickets.",
+  "Round unavailable or invalid ticket number.": "Round unavailable or invalid ticket number.",
+  "Reservations are temporarily unavailable because Telegram is not configured.": "Reservations are temporarily unavailable because Telegram is not configured.",
+  "Too many requests. Try again in a minute.": "Too many requests. Try again in a minute.",
+  "Payment screenshot received. Your tickets are still awaiting organizer confirmation.": "Payment screenshot received. Your tickets are still awaiting organizer confirmation."
+  ,"Ticket details": "Ticket details"
+  ,"Number {{number}}": "Number {{number}}"
+  ,"This ticket has been confirmed and is unavailable.": "This ticket has been confirmed and is unavailable."
+  ,"Phone": "Phone"
+  ,"Location": "Location"
+  ,"Amount": "Amount"
+  ,"Customer": "Customer"
+  ,"Search name, phone, ticket, reference": "Search name, phone, ticket, reference"
+  ,"Enter customer details and choose 1–10 ticket numbers.": "Enter customer details and choose 1–10 ticket numbers."
+  ,"No open round is available.": "No open round is available."
+  ,"Ticket numbers must be unique and in range.": "Ticket numbers must be unique and in range."
+  ,"Ticket {{number}} is no longer available.": "Ticket {{number}} is no longer available."
+  ,"Telegram is still recording this reservation. Retry shortly.": "Telegram is still recording this reservation. Retry shortly."
+  ,"Telegram could not record this reservation. No tickets were reserved; please try again.": "Telegram could not record this reservation. No tickets were reserved; please try again."
+  ,"Telegram could not record this assignment. No tickets were assigned.": "Telegram could not record this assignment. No tickets were assigned."
+  ,"Payment proof was saved, but Telegram could not be updated yet. Retry shortly.": "Payment proof was saved, but Telegram could not be updated yet. Retry shortly."
+  ,"Payment screenshot not found.": "Payment screenshot not found."
+  ,"Unsupported reservation action.": "Unsupported reservation action."
+  ,"Reservation not found.": "Reservation not found."
+  ,"Status is saved; Telegram synchronization will retry shortly.": "Status is saved; Telegram synchronization will retry shortly."
+  ,"Reservation is no longer awaiting this action.": "Reservation is no longer awaiting this action."
+  ,"A payment screenshot is required before confirming payment.": "A payment screenshot is required before confirming payment."
+  ,"Telegram webhook authentication failed.": "Telegram webhook authentication failed."
+  ,"Telegram reservation channel is not configured.": "Telegram reservation channel is not configured."
+  ,"Round not found.": "Round not found."
+  ,"Close the current open round before opening another.": "Close the current open round before opening another."
+  ,"Close the round before announcing a winner.": "Close the round before announcing a winner."
+  ,"Enter the winning ticket number.": "Enter the winning ticket number."
+  ,"Choose a paid ticket in this round.": "Choose a paid ticket in this round."
+  ,"Unsupported round action.": "Unsupported round action."
+  ,"Enter a round name, 1–5000 tickets, and a valid ticket price.": "Enter a round name, 1–5000 tickets, and a valid ticket price."
+  ,"Enter customer details and choose 1–10 ticket numbers.": "Enter customer details and choose 1–10 ticket numbers."
+  ,"Search name, phone, ticket, reference": "Search name, phone, ticket, reference"
+  ,"e.g. 12, 38, 104": "e.g. 12, 38, 104"
+  ,"Phone number": "Phone number"
+  ,"Location": "Location"
+  ,"Amount": "Amount"
+  ,"Lottery round created. Open it from the rounds list when it is ready.": "Lottery round created. Open it from the rounds list when it is ready."
+  ,"Enter the paid winning ticket number": "Enter the paid winning ticket number"
+  ,"Customer": "Customer"
+  ,"Status": "Status"
+  ,"Ticket {{number}}, {{status}}": "Ticket {{number}}, {{status}}"
+  ,"Ticket {{number}}, selected by you": "Ticket {{number}}, selected by you"
+  ,"{{status}}": "{{status}}"
+  ,"{{count}} reservations": "{{count}} reservations"
+  ,"{{count}} tickets": "{{count}} tickets"
+  ,"Tickets: {{count}} numbers": "Tickets: {{count}} numbers"
+  ,"Closes {{date}}": "Closes {{date}}"
+  ,"{{price}} / ticket": "{{price}} / ticket"
+  ,"Hold expires {{date}}": "Hold expires {{date}}"
+  ,"Round is open": "Round is open"
+  ,"Waiting for next round": "Waiting for next round"
+  ,"Ticket numbers": "Ticket numbers"
+  ,"Status: {{status}}": "Status: {{status}}"
+  ,"Reference: {{id}}": "Reference: {{id}}"
+  ,"Reservation receipt": "Reservation receipt"
+  ,"Payment is confirmed by the organizer.": "Payment is confirmed by the organizer."
+  ,"Close": "Close"
+  ,"HURISA TICKET records": "HURISA TICKET records"
+  ,"Generated {{date}}. Personal information is confidential.": "Generated {{date}}. Personal information is confidential."
+  ,"Personal information is confidential.": "Personal information is confidential."
+  ,"Ticket inventory": "Ticket inventory"
+  ,"No active round": "No active round"
+  ,"available": "Available"
+  ,"pending": "Awaiting confirmation"
+  ,"paid": "Taken"
+  ,"rejected": "Rejected"
+  ,"expired": "Expired"
+  ,"released": "Released"
+  ,"draft": "Draft"
+  ,"open": "Open"
+  ,"closed": "Closed"
+  ,"in 24 hours": "in 24 hours"
+  ,"Toggle navigation": "Toggle navigation"
+  ,"HURISA TICKET home": "HURISA TICKET home"
+  ,"e.g. New Year Draw": "e.g. New Year Draw"
+  ,"e.g. Grand prize": "e.g. Grand prize"
+  ,"e.g. Addis Ababa": "e.g. Addis Ababa"
+  ,"ORGANIZER ACTION": "ORGANIZER ACTION"
+  ,"ROUND OVERVIEW": "ROUND OVERVIEW"
+  ,"REFERENCE": "REFERENCE"
+  ,"Name": "Name"
+  ,"Proof uploaded": "Proof uploaded"
+  ,"Expires": "Expires"
+  ,"yes": "yes"
+  ,"no": "no"
+  ,"Keep this reference to check your reservation.": "Keep this reference to check your reservation."
+  ,"Reservations ({{count}})": "Reservations ({{count}})"
+  ,"Ticket inventory ({{count}})": "Ticket inventory ({{count}})"
+  ,"THIS ROUND'S PRIZE": "THIS ROUND'S PRIZE"
+  ,"Request failed ({{status}})": "Request failed ({{status}})"
+  ,"/ ticket": "/ ticket"
+  ,"Search ticket number": "Search ticket number"
+  ,"Hurisa Ticket home": "Hurisa Ticket home"
+  ,"Administrator authentication required": "Administrator authentication required"
+  ,"Choose a payment screenshot.": "Choose a payment screenshot."
+  ,"Reservation is no longer pending.": "Reservation is no longer pending."
+  ,"Origin not allowed.": "Origin not allowed."
+  ,"Not found.": "Not found."
+  ,"The server could not be reached. Check your connection and try again.": "The server could not be reached. Check your connection and try again."
+}

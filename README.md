@@ -1,53 +1,115 @@
 # HURISA TICKET
 
-A mobile-first lottery reservation app for Ethiopia. The public React/Vite site reads ticket state and submits reservations to a Cloudflare Worker backed by D1. Customer records are only returned through authenticated organizer endpoints; public reference lookup returns status and ticket numbers only.
+Mobile-first lottery reservations for Ethiopia, with English UI, ETB pricing, private customer lookup, organizer payment review, and a private Telegram channel record for every reservation.
 
-## Local development
+The customer and organizer interfaces support English, Afaan Oromo, and Amharic. The first visit uses the browser language when supported; the selector stores the choice in local storage. Resource files are under `locales/`, and locale tests check translation-key and interpolation parity.
+
+## Architecture and consistency
+
+- `App.jsx` is the customer and organizer interface. It polls public ticket state every 15 seconds, uses an idempotency key when submitting a reservation, and never confirms payment from customer actions.
+- `worker/api.js` validates requests, guards ticket claims, handles private organizer operations, expires holds, and serves the Telegram webhook.
+- `worker/telegram.js` formats private reservation messages, escapes customer-supplied text, and controls Telegram inline buttons.
+- The private Telegram channel contains one structured message per reservation. It includes the customer details, round, ticket numbers, amount, payment-proof status, reservation status, and organizer buttons. Customer phone numbers and proofs must never be placed in a public channel.
+- Cloudflare D1 is retained as the smallest practical coordination/index layer: round inventory, the conditional ticket-claim lock, idempotency key, Telegram chat/message ID mapping, and a retryable Telegram sync marker. D1 also holds payment proof images so they remain accessible only through organizer-authenticated routes. Telegram has no message-history search, uniqueness constraints, or multi-ticket transactions, so it cannot safely replace this durable index. Organizer decisions are applied through Telegram callbacks or the authenticated organizer desk, then reflected in the message and the D1 availability projection.
+- Conditional ticket updates prevent two requests from claiming the same number. Multi-ticket reservations release any partial claims if one number is no longer available. D1 batches status, ticket, and payment updates. Duplicate requests reuse the same reservation; repeated organizer actions are idempotent.
+- A five-minute Worker cron expires holds and retries messages marked out of sync. Telegram and D1 cannot share a transaction: a rare process failure after Telegram accepts `sendMessage` but before D1 stores the returned message ID can leave an orphan Telegram post. Telegram does not offer a send idempotency key or arbitrary message lookup to close this gap. D1 idempotency still prevents a duplicate ticket reservation; inspect the private channel if this rare delivery boundary is encountered.
+- New reservations fail closed with HTTP 503 when Telegram cannot be configured or cannot accept the reservation record. A screenshot only updates the proof indicator. Only an authorized organizer's explicit confirmation marks tickets taken. Rejection, expiry, or release makes tickets available again.
+
+## Local setup
 
 Requirements: Node.js 20+ and npm.
 
-1. Install packages with `npm install`.
-2. Apply the local database schema with `npm run db:migrate:local`.
-3. Start the API and local D1 with `npm run dev:worker` in one terminal.
-4. Start the site with `npm run dev` in another terminal. Vite proxies `/api` to the Worker on port 8787.
+1. Install dependencies and apply the schema:
 
-Create a local admin account before signing in. Generate a random salt and the SHA-256 digest of `salt:password`, then insert a record into the local D1 database:
+	```powershell
+	npm install
+	npm run db:migrate:local
+	```
 
-```sql
-INSERT INTO admins(id, username, password_hash)
-VALUES ('admin-1', 'admin', '<sha256-of-salt-colon-password>');
-```
+2. Copy `.env.example` values into the ignored `.dev.vars` file for the Worker. Set a real bot token, private channel ID, bot username, a random webhook secret, comma-separated Telegram organizer user IDs, a long random admin salt, payment instructions, and the local public origin. Never put bot or webhook credentials in Vite variables.
+3. Create an organizer account in local D1. Hash `salt:password` with SHA-256, using the same salt as `ADMIN_PASSWORD_SALT`, then insert the digest:
 
-The `ADMIN_PASSWORD_SALT` secret must match the salt used for the digest. For local Wrangler use, set it in `.dev.vars` (do not commit that file):
+	```sql
+	INSERT INTO admins(id, username, password_hash)
+	VALUES ('admin-1', 'admin', '<sha256-of-salt-colon-password>');
+	```
 
-```text
-ADMIN_PASSWORD_SALT=your-long-random-salt
-PAYMENT_INSTRUCTIONS=Your business payment instructions
-```
+4. Start the API and frontend in separate terminals:
+
+	```powershell
+	npm run dev:worker
+	npm run dev
+	```
+
+	Open the Vite URL printed by the second command. Vite proxies `/api` to the local Worker on port 8787.
+
+## Telegram configuration
+
+1. Create a bot with [@BotFather](https://t.me/BotFather) and keep its token server-side.
+2. Create a **private** channel for reservation records. Add the bot as an administrator with permission to post and edit messages. Configure its channel ID as `TELEGRAM_CHANNEL_ID` (typically a negative ID beginning `-100`). Set `TELEGRAM_BOT_USERNAME` to the bot username (without `@`) to show customers a deep link for optional status notifications.
+3. Collect the numeric Telegram user IDs for trusted organizers and set `TELEGRAM_ORGANIZER_IDS` as a comma-separated list. Channel membership alone does not authorize callback actions.
+4. Deploy the Worker, then set its HTTPS webhook. Use a high-entropy secret matching `TELEGRAM_WEBHOOK_SECRET`:
+
+	```powershell
+	curl.exe --request POST "https://api.telegram.org/bot<TELEGRAM_BOT_TOKEN>/setWebhook" --data-urlencode "url=https://<WORKER_HOST>/api/telegram/webhook" --data-urlencode "secret_token=<TELEGRAM_WEBHOOK_SECRET>"
+	```
+
+	Telegram sends the secret in `X-Telegram-Bot-Api-Secret-Token`; the Worker rejects webhook calls without it. Callback messages are additionally checked against the configured private channel, organizer IDs, and indexed Telegram message ID.
+
+Organizer buttons appear only where appropriate: confirm payment appears after proof upload, reject appears while pending, and release appears after confirmation. The organizer desk uses the same server-side transition rules.
 
 ## Cloudflare deployment
 
-1. Run `npx wrangler login` and create a D1 database with `npx wrangler d1 create hurisa-ticket`.
-2. Replace the placeholder `database_id` in `wrangler.toml` with the created database ID.
-3. Apply the schema using `npm run db:migrate:remote`.
-4. Set secrets using `npx wrangler secret put ADMIN_PASSWORD_SALT`, `npx wrangler secret put TELEGRAM_BOT_TOKEN`, `npx wrangler secret put TELEGRAM_CHANNEL_ID`, and `npx wrangler secret put TELEGRAM_ADMIN_CHAT_ID`. Never put secrets in Vite environment variables or commit them.
-5. Set `PUBLIC_ORIGIN` in `wrangler.toml` to the exact public site origin. Configure `PAYMENT_INSTRUCTIONS` as a Worker secret or variable.
-6. Deploy the API with `npm run deploy:worker`.
-7. Deploy the Vite `dist/` output to Cloudflare Pages. For separate Pages and Worker origins, set the Pages build variable `VITE_API_URL` to the Worker origin. The Worker CORS origin must match the Pages origin.
+1. Authenticate and create a D1 database:
 
-Use a unique administrator password and random salt. Basic authentication is suitable only as an MVP; put the admin API behind Cloudflare Access or replace it with a short-lived session flow before broad production use. Configure a real rate-limit binding for production; the Worker uses it when an `RATE` KV binding is present. D1 remains the source of truth.
+	```powershell
+	npx wrangler login
+	npx wrangler d1 create hurisa-ticket
+	```
 
-## Features
+2. Put the created database ID in `wrangler.toml`, set `PUBLIC_ORIGIN` to the exact public site origin, and apply migrations:
 
-- Public round details and live availability for all configured ticket numbers.
-- Ticket search and multi-ticket reservations (up to 10) with a 24-hour hold.
-- Private reservation references and public status lookup without customer details.
-- Required JPG, PNG, or WebP payment screenshot upload (up to 1.5 MB), stored privately in D1 and visible only to authenticated organizers.
-- Organizer sign-in, ticket assignment, reservation search, proof review, manual payment confirmation/rejection, and round management. Payment confirmation is blocked until screenshot proof is uploaded.
-- Prize details, winner announcement for a paid ticket after the round closes, Telegram notifications, CSV export, and print-to-PDF reports.
+	```powershell
+	npm run db:migrate:remote
+	```
 
-Ticket and reservation records can be saved as PDF using the organizer's **Print / Save PDF** action and the browser's print dialog. No payment gateway is integrated; customers upload a payment screenshot and the organizer verifies it manually before confirming payment.
+3. Set server-only values as Worker secrets (do not add them to `[vars]` or Vite build variables):
 
-## Validation
+	```powershell
+	npx wrangler secret put TELEGRAM_BOT_TOKEN
+	npx wrangler secret put TELEGRAM_WEBHOOK_SECRET
+	npx wrangler secret put ADMIN_PASSWORD_SALT
+	npx wrangler secret put PAYMENT_INSTRUCTIONS
+	```
 
-Run `npm run build` for the frontend production build. Run `node --check worker/api.js` for a Worker syntax check. Cloudflare deployment, Telegram delivery, and the live D1 workflows require Cloudflare account credentials and configured bindings.
+	Set `TELEGRAM_CHANNEL_ID`, `TELEGRAM_BOT_USERNAME`, and `TELEGRAM_ORGANIZER_IDS` as Worker variables in `wrangler.toml` or the Cloudflare dashboard. Deploy with `npm run deploy:worker`.
+4. Build and deploy the frontend `dist/` directory to Cloudflare Pages. If Pages and Worker use different origins, define `VITE_API_URL` as a Pages build variable and set Worker `PUBLIC_ORIGIN` to the Pages origin.
+5. Register the webhook using the deployed Worker HTTPS URL and the same webhook secret using the command above. Create the initial admin row in the remote D1 database.
+
+## Environment variables
+
+- `TELEGRAM_BOT_TOKEN`: BotFather token; server-only secret.
+- `TELEGRAM_CHANNEL_ID`: ID of the private reservation channel.
+- `TELEGRAM_BOT_USERNAME`: optional bot username used in the customer status-update deep link.
+- `TELEGRAM_WEBHOOK_SECRET`: random value used to verify Telegram webhook requests.
+- `TELEGRAM_ORGANIZER_IDS`: comma-separated numeric Telegram user IDs allowed to press organizer buttons.
+- `ADMIN_PASSWORD_SALT`: salt used to verify the organizer password hash.
+- `PAYMENT_INSTRUCTIONS`: customer-facing payment guidance.
+- `PUBLIC_ORIGIN`: exact frontend origin allowed by Worker CORS.
+- `VITE_API_URL`: optional frontend API origin, only when not using the same-origin/Vite proxy setup.
+
+## Testing
+
+```powershell
+npm test
+npm run build
+node --check worker/api.js
+```
+
+Unit tests cover Telegram message escaping, private reservation fields, proof-gated confirmation controls, release controls, and terminal statuses. The full live Telegram confirmation/rejection flow requires a configured bot, private channel, webhook, and Cloudflare environment; those external credentials are intentionally not included here.
+
+## Existing features
+
+Lottery rounds, ticket selection/search, 24-hour reservations, status lookup, payment proof upload/review, organizer assignment, reservation history, winner announcements, CSV export, and print/PDF reports remain in place. Proof images are limited to JPEG, PNG, or WebP up to 1.5 MB and are only served to authenticated organizers. No payment gateway is integrated; the organizer verifies payment manually.
+
+Basic authentication is retained for the organizer desk as an MVP. Before broad production use, put those routes behind Cloudflare Access or replace Basic auth with short-lived sessions, and configure a production rate-limit binding.

@@ -1,0 +1,272 @@
+{
+  "Home": "መነሻ",
+  "Tickets": "ቲኬቶች",
+  "How it works": "አሰራሩ",
+  "Check reservation": "ቦታ ማስያዣዎን ይመልከቱ",
+  "Ticket details": "የቲኬት ዝርዝር",
+  "Number {{number}}": "ቁጥር {{number}}",
+  "Selected by you": "እርስዎ መርጠዋል",
+  "Available": "ይገኛል",
+  "Awaiting confirmation": "ማረጋገጫ በመጠባበቅ ላይ",
+  "Round closed": "ዙሩ ተዘግቷል",
+  "Taken": "ተይዟል",
+  "This ticket is available to reserve.": "ይህ ቲኬት ለማስያዝ ይገኛል።",
+  "This ticket is reserved and waiting for organizer confirmation.": "ይህ ቲኬት ተይዟል፤ የአዘጋጁን ማረጋገጫ እየጠበቀ ነው።",
+  "This round is closed to new reservations.": "ይህ ዙር ለአዲስ ቦታ ማስያዣ ተዘግቷል።",
+  "This ticket has been confirmed and is unavailable.": "ይህ ቲኬት ተረጋግጧል፤ አይገኝም።",
+  "Ticket price": "የቲኬት ዋጋ",
+  "Remove from selection": "ከምርጫ ያስወግዱ",
+  "Select this ticket": "ይህን ቲኬት ይምረጡ",
+  "Organizer": "አዘጋጅ",
+  "Organizer desk": "የአዘጋጅ ማዕከል",
+  "Organizer login": "የአዘጋጅ መግቢያ",
+  "Organizer / HURISA TICKET": "አዘጋጅ / HURISA TICKET",
+  "Manage your rounds, reservations, and confirmed payments.": "ዙሮችን፣ ቦታ ማስያዣዎችን እና የተረጋገጡ ክፍያዎችን ያስተዳድሩ።",
+  "Public page": "የህዝብ ገጽ",
+  "Sign out": "ውጣ",
+  "Organizer sign in": "የአዘጋጅ መግቢያ",
+  "Use your administrator account to manage this lottery.": "ይህን ሎተሪ ለማስተዳደር የአስተዳዳሪ መለያዎን ይጠቀሙ።",
+  "Username": "የተጠቃሚ ስም",
+  "Password": "የይለፍ ቃል",
+  "Signing in…": "በመግባት ላይ…",
+  "Sign in": "ግባ",
+  "Round overview": "የዙር አጠቃላይ እይታ",
+  "Assign tickets": "ቲኬቶችን ይመድቡ",
+  "Export CSV": "CSV ያውጡ",
+  "Print / Save PDF": "ያትሙ / PDF ያስቀምጡ",
+  "Close form": "ቅጹን ዝጋ",
+  "New round": "አዲስ ዙር",
+  "Organizer action": "የአዘጋጅ እርምጃ",
+  "Tickets are held as pending until you confirm payment.": "ክፍያውን እስኪያረጋግጡ ድረስ ቲኬቶቹ በጊዜያዊነት ይያዛሉ።",
+  "Customer name": "የደንበኛ ስም",
+  "Ticket numbers": "የቲኬት ቁጥሮች",
+  "Assigning…": "በመመደብ ላይ…",
+  "Assign as pending": "በመጠባበቅ ላይ ብለው ይመድቡ",
+  "Tickets total": "ጠቅላላ ቲኬቶች",
+  "Active round": "አሁን ያለው ዙር",
+  "Open for reservation": "ለማስያዝ ክፍት",
+  "Awaiting payment": "ክፍያ በመጠባበቅ ላይ",
+  "Pending reservations": "በመጠባበቅ ላይ ያሉ ቦታ ማስያዣዎች",
+  "Confirmed payments": "የተረጋገጡ ክፍያዎች",
+  "Create a lottery round": "የሎተሪ ዙር ይፍጠሩ",
+  "Round name": "የዙር ስም",
+  "Ticket count": "የቲኬት ብዛት",
+  "Price per ticket (ETB)": "የአንድ ቲኬት ዋጋ (ETB)",
+  "Prize title": "የሽልማት ስም",
+  "Prize details": "የሽልማት ዝርዝር",
+  "Opens at": "የሚከፈትበት ጊዜ",
+  "Closes at": "የሚዘጋበት ጊዜ",
+  "Create round": "ዙር ይፍጠሩ",
+  "Operations": "አስተዳደር",
+  "Reservations": "ቦታ ማስያዣዎች",
+  "Reservation": "ቦታ ማስያዣ",
+  "Action": "እርምጃ",
+  "Payment proof received": "የክፍያ ማረጋገጫ ደርሷል",
+  "Payment proof required": "የክፍያ ማረጋገጫ ያስፈልጋል",
+  "Confirm": "አረጋግጥ",
+  "View proof": "ማረጋገጫውን ይመልከቱ",
+  "Reject": "ውድቅ አድርግ",
+  "Release tickets": "ቲኬቶቹን ልቀቅ",
+  "No matching reservations.": "የሚዛመድ ቦታ ማስያዣ የለም።",
+  "Round management": "የዙር አስተዳደር",
+  "Lottery rounds": "የሎተሪ ዙሮች",
+  "Open round": "ዙሩን ክፈት",
+  "Close round": "ዙሩን ዝጋ",
+  "Announce winner": "አሸናፊውን አሳውቅ",
+  "NOW OPEN": "አሁን ክፍት",
+  "Choose your number.": "ቁጥርዎን ይምረጡ።",
+  "Make it count.": "ዕድልዎን ይጠቀሙ።",
+  "One ticket could turn an ordinary day into your moment. Choose your numbers and reserve securely.": "አንድ ቲኬት ተራ ቀንን ወደ ልዩ ዕድልዎ ሊቀይር ይችላል። ቁጥሮችዎን ይምረጡና ቦታ ማስያዣ ያድርጉ።",
+  "Choose tickets": "ቲኬቶችን ይምረጡ",
+  "Secure reservation": "ታማኝ የቦታ ማስያዣ ሂደት",
+  "Across Ethiopia": "በመላው ኢትዮጵያ",
+  "This round's prize": "የዚህ ዙር ሽልማት",
+  "The next big moment": "ቀጣዩ ታላቅ ዕድል",
+  "Prize details will be announced by the organizer.": "የሽልማቱን ዝርዝር አዘጋጁ ያሳውቃል።",
+  "A new draw is being prepared.": "አዲስ ዕጣ እየተዘጋጀ ነው።",
+  "No active round": "አሁን ያለ ዙር የለም",
+  "Transparent, organizer-confirmed draws": "ግልጽ ዕጣ፤ በአዘጋጁ የሚረጋገጥ",
+  "The draw": "ዕጣው",
+  "Pick your numbers": "ቁጥሮችዎን ይምረጡ",
+  "Choose up to 10 available tickets for this round.": "ለዚህ ዙር እስከ 10 የሚገኙ ቲኬቶችን ይምረጡ።",
+  "Round is open": "ዙሩ ክፍት ነው",
+  "Waiting for next round": "ቀጣዩን ዙር በመጠባበቅ ላይ",
+  "Find a number, e.g. 042": "ቁጥር ፈልግ፣ ለምሳሌ 042",
+  "Selected": "ተመርጧል",
+  "Try again": "እንደገና ይሞክሩ",
+  "Loading ticket numbers…": "የቲኬት ቁጥሮች በመጫን ላይ…",
+  "No active lottery round": "አሁን ያለ የሎተሪ ዙር የለም",
+  "Check back soon for the next draw.": "ለቀጣዩ ዕጣ በቅርቡ ይመለሱ።",
+  "No ticket number matches “{{query}}”.": "“{{query}}” የሚዛመድ የቲኬት ቁጥር የለም።",
+  "{{count}} selected": "{{count}} ተመርጧል",
+  "Select available numbers to continue": "ለመቀጠል የሚገኙ ቁጥሮችን ይምረጡ",
+  "Reserve tickets": "ቲኬቶችን ያስይዙ",
+  "Simple & secure": "ቀላልና ግልጽ",
+  "Three steps to your ticket": "ቲኬትዎን ለማግኘት ሦስት ደረጃዎች",
+  "Choose a number": "ቁጥር ይምረጡ",
+  "Browse the live ticket list and select up to ten available numbers.": "የአሁኑን የቲኬት ዝርዝር ይመልከቱና እስከ አሥር የሚገኙ ቁጥሮችን ይምረጡ።",
+  "Make your reservation": "ቦታ ማስያዣ ያድርጉ",
+  "Share your contact details. Your tickets are held for 24 hours.": "የመገኛ መረጃዎን ያስገቡ። ቲኬቶችዎ ለ24 ሰዓታት ይያዛሉ።",
+  "Confirm your payment": "ክፍያዎን ያረጋግጡ",
+  "Follow the payment instructions. The organizer confirms your ticket after payment.": "የክፍያ መመሪያውን ይከተሉ። ከክፍያ በኋላ አዘጋጁ ቲኬትዎን ያረጋግጣል።",
+  "Fair, clear, and made for everyone.": "ፍትሃዊ፣ ግልጽ እና ለሁሉም።",
+  "Reservation lookup": "ቦታ ማስያዣ ፍለጋ",
+  "Check your ticket": "ቲኬትዎን ይመልከቱ",
+  "Enter the reference you received when you reserved.": "ቦታ ሲያስይዙ የተቀበሉትን ማጣቀሻ ቁጥር ያስገቡ።",
+  "Reservation reference": "የቦታ ማስያዣ ማጣቀሻ",
+  "e.g. 8c14…": "ለምሳሌ 8c14…",
+  "Check status": "ሁኔታውን ይመልከቱ",
+  "Payment is awaiting organizer confirmation. Complete payment and submit its screenshot.": "ክፍያው የአዘጋጁን ማረጋገጫ እየጠበቀ ነው። ክፍያውን ፈጽመው የክፍያ ማረጋገጫ ምስሉን ይላኩ።",
+  "Payment confirmed. Your tickets are confirmed for this draw.": "ክፍያው ተረጋግጧል። ቲኬቶችዎ ለዚህ ዕጣ ተረጋግጠዋል።",
+  "Reservation {{status}}. Contact the organizer for help.": "ቦታ ማስያዣዎ {{status}} ነው። እገዛ ካስፈለገ አዘጋጁን ያነጋግሩ።",
+  "Reference: {{id}}": "ማጣቀሻ፦ {{id}}",
+  "Print ticket receipt": "የቲኬት ደረሰኝ ያትሙ",
+  "Payment screenshot": "የክፍያ ማረጋገጫ ምስል",
+  "Required before the organizer can confirm payment. JPG, PNG, or WebP, up to 1.5 MB.": "አዘጋጁ ክፍያውን ከማረጋገጡ በፊት ያስፈልጋል። JPG፣ PNG ወይም WebP፣ እስከ 1.5 MB።",
+  "Uploading…": "በመጫን ላይ…",
+  "Submit payment proof": "የክፍያ ማረጋገጫ ይላኩ",
+  "Payment screenshot received. The organizer will verify it.": "የክፍያ ማረጋገጫው ደርሷል። አዘጋጁ ያረጋግጠዋል።",
+  "Your tickets, held for you": "ቲኬቶችዎ ለእርስዎ ተይዘዋል",
+  "Your reservation will be held for 24 hours while you complete payment.": "ክፍያዎን እስኪፈጽሙ ድረስ ቦታ ማስያዣዎ ለ24 ሰዓታት ይጠበቃል።",
+  "Full name": "ሙሉ ስም",
+  "Phone number": "ስልክ ቁጥር",
+  "City or location": "ከተማ ወይም አካባቢ",
+  "Reserving…": "በማስያዝ ላይ…",
+  "Your contact information is only visible to the organizer.": "የመገኛ መረጃዎ ለአዘጋጁ ብቻ ይታያል።",
+  "Reservation created": "ቦታ ማስያዣ ተፈጥሯል",
+  "Numbers held for you.": "ቁጥሮቹ ለእርስዎ ተይዘዋል።",
+  "Your reservation reference is private. Keep it safe to check the status later.": "የቦታ ማስያዣ ማጣቀሻዎ የግል ነው። ሁኔታውን በኋላ ለማየት ይህን ማጣቀሻ ይጠቀሙ።",
+  "Reference": "ማጣቀሻ",
+  "Next steps": "ቀጣይ እርምጃዎች",
+  "Complete your payment within 24 hours using the organizer’s published payment method. Your tickets become confirmed after the organizer verifies payment.": "አዘጋጁ ባሳወቀው የክፍያ ዘዴ በ24 ሰዓታት ውስጥ ይክፈሉ። አዘጋጁ ክፍያውን ካረጋገጠ በኋላ ቲኬቶችዎ ይረጋገጣሉ።",
+  "Hold expires {{date}}": "የመያዣ ጊዜው {{date}} ያበቃል",
+  "Screenshot uploaded": "ምስሉ ተጭኗል",
+  "Upload payment screenshot": "የክፍያ ምስል ይጫኑ",
+  "Screenshot received. Your reservation remains pending until the organizer verifies payment.": "ምስሉ ደርሷል። አዘጋጁ ክፍያውን እስኪያረጋግጥ ቦታ ማስያዣዎ በመጠባበቅ ላይ ይቆያል።",
+  "Done": "ተጠናቋል",
+  "Close": "ዝጋ",
+  "Dismiss": "ዝጋ",
+  "Allow pop-ups to print your ticket receipt.": "የቲኬት ደረሰኙን ለማተም ብቅ ባይ መስኮቶችን ይፍቀዱ።",
+  "Allow pop-ups to print or save the report as PDF.": "ሪፖርቱን ለማተም ወይም እንደ PDF ለማስቀመጥ ብቅ ባይ መስኮቶችን ይፍቀዱ።",
+  "Choose a payment screenshot to continue.": "ለመቀጠል የክፍያ ማረጋገጫ ምስል ይምረጡ።",
+  "Screenshot must be smaller than 1.5 MB.": "ምስሉ ከ1.5 MB በታች መሆን አለበት።",
+  "Upload a JPG, PNG, or WebP image.": "JPG፣ PNG ወይም WebP ምስል ይጫኑ።",
+  "The selected file is not a valid supported image.": "የተመረጠው ፋይል የሚደገፍ የምስል ቅርጸት አይደለም።",
+  "Reservation is no longer awaiting payment.": "ይህ ቦታ ማስያዣ ከእንግዲህ ክፍያ አይጠብቅም።",
+  "Reservation reference not found.": "የቦታ ማስያዣ ማጣቀሻው አልተገኘም።",
+  "Choose your payment method and include your reservation reference.": "የክፍያ ዘዴዎን ይምረጡና የቦታ ማስያዣ ማጣቀሻዎን ያካትቱ።",
+  "Language": "ቋንቋ",
+  "English": "English",
+  "Afaan Oromo": "ኦሮምኛ",
+  "Amharic": "አማርኛ",
+  "Connect Telegram for updates": "ዝመናዎችን ለማግኘት Telegram ያገናኙ",
+  "Telegram update connection": "የTelegram ዝመና ግንኙነት",
+  "Open Telegram and press Start to receive updates in {{language}}.": "በ{{language}} ዝመናዎችን ለማግኘት Telegram ከፍተው Start ይጫኑ።",
+  "No Telegram bot is configured for this service.": "ለዚህ አገልግሎት የTelegram ቦት አልተዋቀረም።",
+  "Your reservation {{reference}} is awaiting organizer confirmation. Tickets: {{numbers}}.": "የእርስዎ ቦታ ማስያዣ {{reference}} የአዘጋጁን ማረጋገጫ እየጠበቀ ነው። ቲኬቶች፦ {{numbers}}።",
+  "Payment proof received for reservation {{reference}}. It is awaiting organizer confirmation.": "ለቦታ ማስያዣ {{reference}} የክፍያ ማረጋገጫ ደርሷል፤ የአዘጋጁን ማረጋገጫ እየጠበቀ ነው።",
+  "Reservation {{reference}} is confirmed. Tickets: {{numbers}}.": "ቦታ ማስያዣ {{reference}} ተረጋግጧል። ቲኬቶች፦ {{numbers}}።",
+  "Reservation {{reference}} was rejected and tickets are available again.": "ቦታ ማስያዣ {{reference}} ውድቅ ተደርጓል፤ ቲኬቶቹ እንደገና ይገኛሉ።",
+  "Reservation {{reference}} expired and tickets are available again.": "የቦታ ማስያዣ {{reference}} ጊዜ አልፏል፤ ቲኬቶቹ እንደገና ይገኛሉ።",
+  "Reservation {{reference}} was released and tickets are available again.": "ቦታ ማስያዣ {{reference}} ተለቋል፤ ቲኬቶቹ እንደገና ይገኛሉ።",
+  "Payment proof upload failed.": "የክፍያ ማረጋገጫ ምስሉን መጫን አልተሳካም።",
+  "Choose your numbers and reserve securely.": "ቁጥሮችዎን ይምረጡና ቦታ ማስያዣ ያድርጉ።",
+  "No active round is available.": "ክፍት ዙር አይገኝም።",
+  "Complete your details and choose 1–10 tickets.": "መረጃዎን ያሟሉና ከ1 እስከ 10 ቲኬቶችን ይምረጡ።",
+  "Round unavailable or invalid ticket number.": "ዙሩ አይገኝም ወይም የቲኬት ቁጥሩ ትክክል አይደለም።",
+  "Reservations are temporarily unavailable because Telegram is not configured.": "Telegram ስላልተዋቀረ ለጊዜው ቦታ ማስያዝ አይቻልም።",
+  "Too many requests. Try again in a minute.": "ብዙ ጥያቄዎች ተልከዋል። ከአንድ ደቂቃ በኋላ እንደገና ይሞክሩ።",
+  "Payment screenshot received. Your tickets are still awaiting organizer confirmation.": "የክፍያ ማረጋገጫው ደርሷል። ቲኬቶችዎ አሁንም የአዘጋጁን ማረጋገጫ እየጠበቁ ነው።",
+  "Allow pop-ups to print your ticket receipt.": "የቲኬት ደረሰኙን ለማተም ብቅ ባይ መስኮቶችን ይፍቀዱ።",
+  "Allow pop-ups to print or save the report as PDF.": "ሪፖርቱን ለማተም ወይም እንደ PDF ለማስቀመጥ ብቅ ባይ መስኮቶችን ይፍቀዱ።",
+  "Choose a payment screenshot to continue.": "ለመቀጠል የክፍያ ማረጋገጫ ምስል ይምረጡ።",
+  "Screenshot must be smaller than 1.5 MB.": "ምስሉ ከ1.5 MB በታች መሆን አለበት።",
+  "Upload a JPG, PNG, or WebP image.": "JPG፣ PNG ወይም WebP ምስል ይጫኑ።",
+  "The selected file is not a valid supported image.": "የተመረጠው ፋይል የሚደገፍ የምስል ቅርጸት አይደለም።",
+  "Reservation is no longer awaiting payment.": "ይህ ቦታ ማስያዣ ከእንግዲህ ክፍያ አይጠብቅም።",
+  "Reservation reference not found.": "የቦታ ማስያዣ ማጣቀሻው አልተገኘም።"
+  ,"Phone": "ስልክ"
+  ,"Location": "አካባቢ"
+  ,"Amount": "መጠን"
+  ,"Customer": "ደንበኛ"
+  ,"Search name, phone, ticket, reference": "ስም፣ ስልክ፣ ቲኬት ወይም ማጣቀሻ ይፈልጉ"
+  ,"Enter customer details and choose 1–10 ticket numbers.": "የደንበኛ መረጃዎን ያስገቡና ከ1 እስከ 10 ቲኬቶችን ይምረጡ።"
+  ,"No open round is available.": "ክፍት ዙር አይገኝም።"
+  ,"Ticket numbers must be unique and in range.": "የቲኬት ቁጥሮች የተለያዩና በተፈቀደው ክልል ውስጥ መሆን አለባቸው።"
+  ,"Ticket {{number}} is no longer available.": "ቲኬት {{number}} ከእንግዲህ አይገኝም።"
+  ,"Telegram is still recording this reservation. Retry shortly.": "Telegram ይህን ቦታ ማስያዣ እየመዘገበ ነው። ትንሽ ቆይተው እንደገና ይሞክሩ።"
+  ,"Telegram could not record this reservation. No tickets were reserved; please try again.": "Telegram ይህን ቦታ ማስያዣ መመዝገብ አልቻለም። ቲኬቶች አልተያዙም፤ እንደገና ይሞክሩ።"
+  ,"Telegram could not record this assignment. No tickets were assigned.": "Telegram ይህን ምደባ መመዝገብ አልቻለም። ቲኬቶች አልተመደቡም።"
+  ,"Payment proof was saved, but Telegram could not be updated yet. Retry shortly.": "የክፍያ ማረጋገጫው ተቀምጧል፤ Telegram ግን ገና አልተዘመነም። ትንሽ ቆይተው እንደገና ይሞክሩ።"
+  ,"Payment screenshot not found.": "የክፍያ ማረጋገጫ ምስሉ አልተገኘም።"
+  ,"Unsupported reservation action.": "ይህ የቦታ ማስያዣ እርምጃ አይደገፍም።"
+  ,"Reservation not found.": "ቦታ ማስያዣው አልተገኘም።"
+  ,"Status is saved; Telegram synchronization will retry shortly.": "ሁኔታው ተቀምጧል፤ Telegram ማመሳሰሉ በቅርቡ እንደገና ይሞከራል።"
+  ,"Reservation is no longer awaiting this action.": "ይህ ቦታ ማስያዣ ከእንግዲህ ይህን እርምጃ አይጠብቅም።"
+  ,"A payment screenshot is required before confirming payment.": "ክፍያውን ከማረጋገጥዎ በፊት የክፍያ ማረጋገጫ ምስል ያስፈልጋል።"
+  ,"Telegram webhook authentication failed.": "የTelegram webhook ማረጋገጫ አልተሳካም።"
+  ,"Telegram reservation channel is not configured.": "የTelegram ቦታ ማስያዣ ቻናል አልተዋቀረም።"
+  ,"Round not found.": "ዙሩ አልተገኘም።"
+  ,"Close the current open round before opening another.": "ሌላ ዙር ከመክፈትዎ በፊት አሁን ክፍት ያለውን ዙር ይዝጉ።"
+  ,"Close the round before announcing a winner.": "አሸናፊን ከማሳወቅዎ በፊት ዙሩን ይዝጉ።"
+  ,"Enter the winning ticket number.": "የአሸናፊውን ቲኬት ቁጥር ያስገቡ።"
+  ,"Choose a paid ticket in this round.": "በዚህ ዙር የተከፈለበትን ቲኬት ይምረጡ።"
+  ,"Unsupported round action.": "ይህ የዙር እርምጃ አይደገፍም።"
+  ,"Enter a round name, 1–5000 tickets, and a valid ticket price.": "የዙር ስም፣ ከ1 እስከ 5000 ቲኬቶች፣ እና ትክክለኛ ዋጋ ያስገቡ።"
+  ,"e.g. 12, 38, 104": "ለምሳሌ 12፣ 38፣ 104"
+  ,"Lottery round created. Open it from the rounds list when it is ready.": "የሎተሪ ዙሩ ተፈጥሯል። ሲዘጋጅ ከዙሮች ዝርዝር ይክፈቱት።"
+  ,"Enter the paid winning ticket number": "የተከፈለበትን አሸናፊ ቲኬት ቁጥር ያስገቡ"
+  ,"Status": "ሁኔታ"
+  ,"Ticket {{number}}, {{status}}": "ቲኬት {{number}}፣ {{status}}"
+  ,"Ticket {{number}}, selected by you": "ቲኬት {{number}}፣ እርስዎ መርጠዋል"
+  ,"{{status}}": "{{status}}"
+  ,"{{count}} reservations": "{{count}} ቦታ ማስያዣዎች"
+  ,"{{count}} tickets": "{{count}} ቲኬቶች"
+  ,"Tickets: {{count}} numbers": "ቲኬቶች፦ {{count}} ቁጥሮች"
+  ,"Closes {{date}}": "በ{{date}} ይዘጋል"
+  ,"{{price}} / ticket": "{{price}} / ቲኬት"
+  ,"Status: {{status}}": "ሁኔታ፦ {{status}}"
+  ,"Reservation receipt": "የቦታ ማስያዣ ደረሰኝ"
+  ,"Payment is confirmed by the organizer.": "ክፍያው በአዘጋጁ ይረጋገጣል።"
+  ,"HURISA TICKET records": "የHURISA TICKET መዝገቦች"
+  ,"Generated {{date}}. Personal information is confidential.": "በ{{date}} ተዘጋጅቷል። የግል መረጃ ሚስጥራዊ ነው።"
+  ,"Personal information is confidential.": "የግል መረጃ ሚስጥራዊ ነው።"
+  ,"Ticket inventory": "የቲኬት ዝርዝር"
+  ,"available": "ይገኛል"
+  ,"pending": "በመጠባበቅ ላይ"
+  ,"paid": "ተከፍሏል"
+  ,"rejected": "ውድቅ ተደርጓል"
+  ,"expired": "ጊዜው አልፏል"
+  ,"released": "ተለቋል"
+  ,"draft": "ረቂቅ"
+  ,"open": "ክፍት"
+  ,"closed": "ተዘግቷል"
+  ,"in 24 hours": "በ24 ሰዓታት ውስጥ"
+  ,"Toggle navigation": "የአሰሳ ምናሌን ይቀይሩ"
+  ,"HURISA TICKET home": "የHURISA TICKET መነሻ"
+  ,"e.g. New Year Draw": "ለምሳሌ የአዲስ ዓመት ዕጣ"
+  ,"e.g. Grand prize": "ለምሳሌ ታላቅ ሽልማት"
+  ,"e.g. Addis Ababa": "ለምሳሌ አዲስ አበባ"
+  ,"ORGANIZER ACTION": "የአዘጋጅ እርምጃ"
+  ,"ROUND OVERVIEW": "የዙር አጠቃላይ እይታ"
+  ,"REFERENCE": "ማጣቀሻ"
+  ,"Name": "ስም"
+  ,"Proof uploaded": "ማረጋገጫ ተጭኗል"
+  ,"Expires": "የሚያበቃበት ጊዜ"
+  ,"yes": "አዎ"
+  ,"no": "አይ"
+  ,"Keep this reference to check your reservation.": "ቦታ ማስያዣዎን ለመመልከት ይህን ማጣቀሻ ያስቀምጡ።"
+  ,"Reservations ({{count}})": "ቦታ ማስያዣዎች ({{count}})"
+  ,"Ticket inventory ({{count}})": "የቲኬት ዝርዝር ({{count}})"
+  ,"THIS ROUND'S PRIZE": "የዚህ ዙር ሽልማት"
+  ,"Request failed ({{status}})": "ጥያቄው አልተሳካም ({{status}})"
+  ,"/ ticket": "/ ቲኬት"
+  ,"Search ticket number": "የቲኬት ቁጥር ይፈልጉ"
+  ,"Hurisa Ticket home": "የHurisa Ticket መነሻ"
+  ,"Administrator authentication required": "የአስተዳዳሪ ማረጋገጫ ያስፈልጋል"
+  ,"Choose a payment screenshot.": "የክፍያ ማረጋገጫ ምስል ይምረጡ።"
+  ,"Reservation is no longer pending.": "ቦታ ማስያዣው ከእንግዲህ በመጠባበቅ ላይ አይደለም።"
+  ,"Origin not allowed.": "ይህ ምንጭ አልተፈቀደም።"
+  ,"Not found.": "አልተገኘም።"
+  ,"The server could not be reached. Check your connection and try again.": "ከሰርቨሩ ጋር መገናኘት አልተቻለም። ግንኙነትዎን ይመልከቱና እንደገና ይሞክሩ።"
+}

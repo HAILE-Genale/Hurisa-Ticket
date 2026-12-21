@@ -1,1 +1,25 @@
+.ticket-number.available{background:#fff;border-color:#d6dde4;color:#344355}
+.ticket-number.pending{background:#fff0d9;border-color:#e8b35d;color:#865515;cursor:pointer}
+.ticket-number.paid,.ticket-number.winner{background:#dcefe4;border-color:#91c7a2;color:#246440;cursor:pointer}
+.ticket-number.closed{background:#e8ebef;border-color:#d7dde4;color:#929ba6;cursor:pointer}
+.ticket-number.selected{background:#dceaff;border-color:#4f8de6;color:#164e98;box-shadow:inset 0 0 0 1px #4f8de6}
+.ticket-number:focus-visible{outline:3px solid #3478ce;outline-offset:2px}
+.legend-dot.selected{background:#dceaff;border-color:#4f8de6}
+.legend-dot.paid{background:#dcefe4;border-color:#91c7a2}
+.ticket-detail-dialog{width:min(100%,440px)}
+.ticket-detail-dialog h2{margin-bottom:12px}
+.ticket-detail-dialog>p{margin:15px 0;color:#627084;font-size:13px;line-height:1.6}
+.ticket-detail-price{display:flex;justify-content:space-between;align-items:center;margin:20px 0;padding:13px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:12px;color:#6b7787}
+.ticket-detail-price strong{color:var(--ink);font-size:15px}
+.status-selected{background:#e4efff;color:#245a9e}
+.ticket-legend{flex-wrap:wrap;row-gap:9px}
+@media(max-width:480px){.ticket-detail-dialog{padding:25px 20px}.ticket-detail-price{margin:15px 0}}
+.language-select select{min-height:36px;max-width:145px;padding:0 27px 0 9px;border:1px solid #d5dce4;border-radius:3px;background:#fff;color:var(--ink);font:600 11px 'DM Sans','Noto Sans Ethiopic',Nyala,sans-serif}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.telegram-connect{display:grid;gap:8px;margin:16px 0}
+.telegram-connect>small{font-size:10px;line-height:1.55;color:#718093}
+.ticket-legend::after{content:none!important;display:none!important}
+html:lang(am),html:lang(am) body,html:lang(am) button,html:lang(am) input,html:lang(am) select{font-family:'Noto Sans Ethiopic','DM Sans',Nyala,sans-serif}
+@media(max-width:760px){.language-select select{max-width:98px;min-height:34px;padding-left:6px;padding-right:21px;font-size:10px}.header-actions{gap:7px}}
+@media(max-width:390px){.language-select select{max-width:88px}.header-actions{margin-right:5px}}
 .ticket-number.closed,.ticket-number.paid{background:#e8ebef;border-color:#e1e5e9;color:#929ba6;cursor:not-allowed}.ticket-number.winner{background:#f6e1aa;border-color:#e0bb68;color:#624a1b;cursor:not-allowed}.ticket-legend::after{content:'Winner';padding-left:14px;color:#667487;font-size:10px;background:radial-gradient(circle,#f6e1aa 50%,#e0bb68 52%) left center/8px 8px no-repeat}.proof-upload-form{display:grid;gap:8px;margin:17px 0}.proof-upload-form label{display:grid;gap:7px;font-size:11px;font-weight:700;color:#39495b}.proof-upload-form input[type=file]{height:auto;padding:9px;border:1px dashed #cbd4de;background:#f8fafb;font-size:10px}.proof-upload-form>small{font-size:9px;color:#788597;line-height:1.5}.proof-success{font-size:11px;color:#33724f;line-height:1.5}.proof-received{color:#33724f!important}.proof-needed{color:#9a6f25!important}.proof-preview-dialog{width:min(100%,760px);padding:48px 20px 20px}.proof-preview-dialog img{display:block;max-width:100%;max-height:75vh;margin:auto;object-fit:contain}

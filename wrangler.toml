@@ -10,3 +10,6 @@ migrations_dir = "migrations"
 
 [vars]
 PUBLIC_ORIGIN = "http://localhost:5173"
+
+[triggers]
+crons = ["*/5 * * * *"]
