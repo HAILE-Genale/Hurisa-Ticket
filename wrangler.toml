@@ -1,0 +1,12 @@
+name = "hurisa-ticket-api"
+main = "worker/api.js"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "hurisa-ticket"
+database_id = "00000000-0000-0000-0000-000000000001"
+migrations_dir = "migrations"
+
+[vars]
+PUBLIC_ORIGIN = "http://localhost:5173"
